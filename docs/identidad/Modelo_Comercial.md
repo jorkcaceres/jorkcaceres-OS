@@ -1,7 +1,7 @@
 # Modelo Comercial
 
-**Versión:** 1.1  
-**Estado:** Aprobado
+**Versión:** 1.2  
+**Estado:** Borrador
 
 ## Propósito
 
@@ -27,10 +27,42 @@ La oferta pública se organiza en tres servicios: Inteligencia de Negocio, Prese
 
 Con corte a octubre de 2026, Jorkcáceres puede comunicar los siguientes indicadores autorizados:
 
-- más de 40 clientes acompañados;
-- 98 % de satisfacción registrada.
+- más de 40 clientes acompañados desde 2019;
+- calificación de 5.0 de 5 entre los clientes recientes: 5 de 8 respondieron.
 
 Estas cifras son una referencia fechada, no una afirmación permanente. Antes de reutilizarlas en el sitio web, propuestas o piezas comerciales se valida que su fuente y fecha de corte sigan vigentes.
+
+### Formas de comunicarlas
+
+Los indicadores se comunican siempre en una de estas dos formas, tanto en presentaciones como en el sitio web.
+
+**Forma ampliada** (presentaciones y tarjetas):
+
+> +40 clientes acompañados desde 2019
+> Calificación de nuestros clientes recientes: 5.0 de 5
+> 5 de 8 respondieron · octubre de 2026
+
+**Forma compacta** (sitio web, donde el espacio es limitado):
+
+> +40 clientes acompañados desde 2019 · Calificación 5.0 de 5
+> (5 de 8 clientes recientes respondieron · octubre de 2026)
+
+Reglas comunes:
+
+- La calificación siempre indica cuántos clientes respondieron, de cuántos, y la fecha de corte.
+- Se escribe con punto decimal y un decimal. En frases se usa «5.0 de 5»; en tarjetas compactas, «5.0/5».
+- No se publican dos calificaciones distintas en una misma pieza.
+- No se publican conteos operativos, como servicios activos o proyectos en curso.
+- Cuando la base de respuestas es pequeña, se publica la calificación con su base y no se destacan porcentajes.
+
+### Medición de la satisfacción
+
+- **Cuándo.** La encuesta del [Portal Jorkcáceres](../activos/Portal_Jorkcaceres.md) se envía al cierre de cada proyecto, como define la sección Cierre.
+- **Qué se mide.** Calificación promedio, CSAT, cumplimiento de expectativas e intención de recompra, según las definiciones del Portal.
+- **Base.** Clientes recientes registrados en el Portal. Al incorporar clientes anteriores, la base se amplía y se actualizan la cifra y la fecha de corte.
+- **Tasa de respuesta.** Respuestas recibidas entre clientes encuestados, informada como «X de N».
+- **Actualización.** Cada trimestre o al cerrar un proyecto, con una nueva fecha de corte.
+- **Resultados históricos.** Las encuestas manuales anteriores al Portal, hechas por WhatsApp, se informan por separado y no se suman a la medición actual.
 
 ## Diferencial
 
@@ -96,6 +128,12 @@ No depende únicamente de cuántas herramientas tenga una empresa, sino de cómo
 Cuando Jorkcáceres no puede resolver por completo un problema, el objetivo sigue siendo ayudar al cliente. La red de networking permite conectarlo con personas o empresas que puedan resolver la necesidad restante.
 
 ## Historial de cambios
+
+### 1.2
+
+- Actualización de los indicadores públicos: clientes acompañados desde 2019 y calificación con su base de respuestas.
+- Estándar de comunicación de indicadores en forma ampliada y compacta.
+- Estándar de medición de la satisfacción: base, tasa de respuesta, actualización y resultados históricos.
 
 ### 1.1
 

@@ -10,6 +10,7 @@
 ### Actualizado
 
 - Presencia Digital 1.1 en estado Borrador: estándar de firma de autoría en sitios entregados (Developed by, Redesigned by y Optimized by) con enlace UTM a jorkcaceres.com, aplicado a Landing Page, Sitio Web y Ecommerce.
+- Modelo Comercial 1.2 en estado Borrador: indicadores públicos actualizados (clientes acompañados desde 2019 y calificación con su base de respuestas), formas ampliada y compacta de comunicarlos y estándar de medición de la satisfacción. Reemplaza el indicador «98 % de satisfacción registrada».
 
 ## [1.4.0] - 2026-10-14
 
