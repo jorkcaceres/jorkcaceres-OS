@@ -21,7 +21,7 @@ El Portal Jorkcáceres validó principios reutilizables para construir y operar 
 
 La V1.1 validó cómo ampliar un activo digital desde la gestión de proyectos hacia una relación continua con clientes, incorporando servicios recurrentes, pagos unificados, priorización administrativa y mecanismos de operación escalable.
 
-### Diagnóstico digital del Portal Jorkcáceres
+### Radiografía de un proceso del Portal Jorkcáceres (antes Diagnóstico digital)
 
 El Diagnóstico digital validó un recorrido adaptable de seis ejes, un modelo de decisión editable y versionado, y un informe que distingue evidencia, información parcial e insuficiencia antes de priorizar acciones.
 

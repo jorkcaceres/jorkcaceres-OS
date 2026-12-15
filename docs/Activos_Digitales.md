@@ -85,7 +85,7 @@ Plataforma propia para dar continuidad a la relación con clientes después del 
 - **Estado:** Consolidado.
 - **Versión actual:** 1.2, base estable.
 - **Capacidad principal:** Soluciones Digitales.
-- **Conocimiento asociado:** experiencia de cliente, servicios recurrentes, pagos, diagnóstico digital, modelos de decisión, arquitectura, seguridad, operación, QA y despliegue.
+- **Conocimiento asociado:** experiencia de cliente, servicios recurrentes, pagos, Radiografía de un proceso, modelos de decisión, arquitectura, seguridad, operación, QA y despliegue.
 - **Documento:** [Portal Jorkcáceres](activos/Portal_Jorkcaceres.md).
 
 ### JC-002 · Propiedades CM
@@ -103,6 +103,7 @@ Aplicación web privada para administrar viviendas arrendadas, relaciones contra
 ### 1.3
 
 - Actualización de JC-001 con Diagnóstico digital y Modelo de decisión.
+- Actualización de JC-001 a 1.3: el Diagnóstico digital pasa a comunicarse como Radiografía de un proceso.
 - Registro de JC-002, Propiedades CM, como activo digital en producción.
 
 ### 1.2

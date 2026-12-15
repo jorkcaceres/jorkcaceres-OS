@@ -1,12 +1,12 @@
 # Portal Jorkcáceres
 
 **ID:** JC-001  
-**Versión:** 1.2  
+**Versión:** 1.3  
 **Estado:** Consolidado
 
 ## Objetivo
 
-Dar continuidad a la relación con clientes después del contacto inicial mediante una plataforma propia, clara y segura para consultar información, recoger retroalimentación y orientar decisiones mediante un diagnóstico digital.
+Dar continuidad a la relación con clientes después del contacto inicial mediante una plataforma propia, clara y segura para consultar información, recoger retroalimentación y orientar decisiones mediante una Radiografía de un proceso.
 
 El portal complementa el sitio web público: el sitio presenta la oferta y facilita el contacto; el portal sostiene la relación y la trazabilidad operativa.
 
@@ -19,7 +19,7 @@ Centraliza información que de otro modo quedaría dispersa entre mensajes, arch
 El activo reúne tres experiencias bajo una misma identidad:
 
 - una experiencia pública, ligera y sin inicio de sesión para encuestas;
-- un área autenticada donde cada cliente consulta únicamente sus proyectos, servicios, pagos, comprobantes, respuestas y diagnósticos digitales;
+- un área autenticada donde cada cliente consulta únicamente sus proyectos, servicios, pagos, comprobantes, respuestas y radiografías de procesos;
 - un área administrativa para crear, asociar, editar y confirmar información operativa.
 
 ## Modelo de información
@@ -30,7 +30,7 @@ El activo reúne tres experiencias bajo una misma identidad:
 - **Servicio:** prestación recurrente asociada a un cliente, con nombre abierto, recurrencia administrable, valor, fecha de renovación, estado y observaciones.
 - **Pago:** registro financiero de un proyecto o de la renovación confirmada de un servicio, con tipo, monto, estado, fecha y comprobante opcional.
 - **Respuesta CSAT:** encuesta pública que se asocia automáticamente al cliente cuando el correo coincide.
-- **Diagnóstico digital:** autoevaluación orientativa asociada al cliente y al negocio evaluado, con conversación, cobertura, resultado individual e informe PDF.
+- **Radiografía de un proceso:** análisis orientativo de un proceso concreto del negocio, asociado al cliente, con conversación, resultado individual e informe PDF. Reemplaza el comunicado «Diagnóstico digital» (ver Transición).
 - **Versión del modelo:** copia de la guía de análisis y respuesta activa al iniciar una sesión, conservada para la trazabilidad metodológica.
 - **Configuración:** servicios, tipos de pago e imágenes de bienvenida administrables desde la aplicación.
 
@@ -125,11 +125,13 @@ La administración puede sincronizar respuestas públicas con clientes mediante 
 
 La respuesta asociada permanece disponible en el historial del cliente. La consistencia del correo es una responsabilidad operativa de la administración.
 
-### Diagnóstico digital
+### Radiografía de un proceso
 
-El diagnóstico ayuda al cliente a comprender sus prácticas digitales y decidir qué mejorar primero. Es una autoevaluación orientativa y no equivale a una auditoría.
+La Radiografía de un proceso es el nombre vigente de este módulo en todo el Portal: inicio público, vista del cliente, resultado, informe PDF, historial y administración. Sustituye a «Diagnóstico digital» (también llamado de madurez digital) porque el análisis se centra en **un proceso específico** y en su cuello de botella, no en una evaluación general del negocio.
 
-El recorrido cubre seis ejes:
+**Transición (diciembre de 2026).** Cambió la comunicación; el modelo todavía no. Hasta que se cargue la nueva guía de análisis y respuesta desde Configuraciones, el motor conserva la lógica anterior descrita a continuación (seis ejes, escala de 0 a 5 y lectura de autoevaluación orientativa). Rutas, tablas y funciones mantienen sus nombres técnicos (`#diagnostico`, `#diagnosticos`, `#admin-diagnosticos`, `digital_diagnostics`, `digital-diagnostic`) para no romper datos ni enlaces. Los diagnósticos existentes se eliminaron con autorización del propietario.
+
+Lógica vigente hasta el cambio de modelo. Ayuda al cliente a comprender sus prácticas digitales y decidir qué mejorar primero; es una autoevaluación orientativa y no equivale a una auditoría. El recorrido cubre seis ejes:
 
 - dirección y prioridades;
 - presencia y captación;
@@ -142,7 +144,7 @@ La conversación no fuerza una cantidad fija de preguntas. Interpreta cada respu
 
 Antes de generar el informe, el sistema revisa la cobertura completa de los seis ejes. Cuando falta información relevante, explica qué necesita conocer; si todavía existe información insuficiente, permite continuar y conserva esa condición en el resultado.
 
-Cada diagnóstico finalizado cuenta con URL propia y aparece en **Mis diagnósticos digitales**. El historial muestra fecha, negocio, cobertura evaluable y versión del modelo, con una única acción para abrir el resultado.
+Cada diagnóstico finalizado cuenta con URL propia y aparece en **Mis radiografías de procesos**. El historial muestra fecha, negocio, cobertura evaluable y versión del modelo, con una única acción para abrir el resultado.
 
 ### Modelo de decisión
 
@@ -207,7 +209,7 @@ Un cambio está terminado cuando:
 - incluye pruebas en el navegador y dispositivo móvil usados por el cliente, especialmente para fechas y controles nativos;
 - prioriza los flujos que modifican datos: clientes, proyectos, servicios, pagos, comprobantes y encuestas;
 - comprueba la regresión de los módulos existentes antes de publicar;
-- valida el recorrido completo del diagnóstico: iniciar, responder los seis ejes, aclarar cuando corresponda, generar, descargar PDF, abrir la URL individual y regresar al historial;
+- valida el recorrido completo de la radiografía: iniciar, responder los seis ejes, aclarar cuando corresponda, generar, descargar PDF, abrir la URL individual y regresar al historial;
 - verifica que el informe no invente evidencia y que las prioridades respondan al objetivo declarado;
 - fue probado en producción en el flujo afectado;
 - su resultado y alcance se comunicaron con precisión.
@@ -216,7 +218,9 @@ Un cambio está terminado cuando:
 
 Las siguientes mejoras deben partir de necesidades reales de operación. Cada módulo nuevo debe definir antes de construirse: problema de negocio, usuario, datos, permisos, validaciones del servidor, experiencia móvil, protección contra abuso y criterio de aceptación.
 
-Para el diagnóstico digital se prioriza:
+Para la Radiografía de un proceso se prioriza:
+
+- cargar la guía de análisis y la guía de respuesta del nuevo modelo desde Configuraciones y retirar la etiqueta «6 Ejes» y la lectura de «autoevaluación orientativa»;
 
 - reforzar la clasificación de objetivos comerciales;
 - hacer más estricta la lectura principal para sintetizar fortaleza, cuello de botella y decisión siguiente;
@@ -248,6 +252,12 @@ Para el diagnóstico digital se prioriza:
 - [Revisión de Conocimiento](../conocimiento/Revision_de_Conocimiento.md)
 
 ## Historial de cambios
+
+### 1.3
+
+- Cambio de comunicación de «Diagnóstico digital» a «Radiografía de un proceso» en inicio, vista del cliente, resultado, PDF y administración.
+- Eliminación de los diagnósticos existentes y registro de la transición: modelo de seis ejes vigente hasta cargar la nueva guía.
+- Publicación en `main` del Portal (commit `f995fc3`).
 
 ### 1.2
 

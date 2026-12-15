@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## [Sin publicar] - 2026-12-14
+
+### Actualizado
+
+- Portal Jorkcáceres a la versión documental 1.3: el Diagnóstico digital se comunica como Radiografía de un proceso (análisis de un proceso específico y su cuello de botella). El modelo de decisión de seis ejes sigue vigente hasta cargar la nueva guía.
+- Activos Digitales, Mantenimiento de Activos, Revisión de Conocimiento y Log con la nueva denominación.
+
 ## [Sin publicar] - 2026-10-19
 
 ### Agregado

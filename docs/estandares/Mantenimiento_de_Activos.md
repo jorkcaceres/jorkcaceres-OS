@@ -21,7 +21,7 @@ Este documento contiene las reglas compartidas. El `CLAUDE.md` de cada repositor
 
 El despliegue de GitHub **no** ejecuta migraciones ni publica Edge Functions. Base de datos, funciones y frontend tienen ciclos propios y se coordinan.
 
-Claude es la herramienta de desarrollo. Es independiente de los proveedores de IA que un activo use en producción: el diagnóstico digital del Portal utiliza la API de OpenAI y su cambio requiere una decisión y pruebas propias.
+Claude es la herramienta de desarrollo. Es independiente de los proveedores de IA que un activo use en producción: la Radiografía de un proceso del Portal utiliza la API de OpenAI y su cambio requiere una decisión y pruebas propias.
 
 ## Datos de referencia
 
@@ -91,7 +91,7 @@ Todo activo en producción cumple:
 
 - Menos despliegues reducen la probabilidad de dejar producción a medias: solo entregas completas llegan a `main`.
 - Cada entrega incrementa la versión visible del activo (`/api/health` en Propiedades CM, `?v=` en recursos del Portal) para confirmar qué está publicado.
-- Los formularios públicos y funciones costosas tienen límites de uso (captcha, cuotas del diagnóstico) para evitar abuso y consumo excesivo.
+- Los formularios públicos y funciones costosas tienen límites de uso (captcha, cuotas de la radiografía) para evitar abuso y consumo excesivo.
 - Si producción falla después de publicar, primero se revierte y luego se diagnostica.
 
 ## Reversión

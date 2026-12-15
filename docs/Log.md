@@ -21,7 +21,7 @@ El activo convirtió una operación manual en una fuente estructurada de informa
 
 El OS incorpora criterios para separar información vigente y evidencia histórica, eliminar archivos de forma completa, delegar sin ampliar privilegios y preparar demostraciones sin datos reales de producción.
 
-### Diagnóstico digital del Portal Jorkcáceres
+### Radiografía de un proceso del Portal Jorkcáceres (antes Diagnóstico digital)
 
 El Portal incorporó una autoevaluación adaptable de seis ejes, un modelo de decisión editable y versionado, historial individual e informes en pantalla y PDF.
 
