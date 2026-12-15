@@ -1,7 +1,7 @@
 # Portal Jorkcáceres
 
 **ID:** JC-001  
-**Versión:** 1.3  
+**Versión:** 1.4  
 **Estado:** Consolidado
 
 ## Objetivo
@@ -127,54 +127,23 @@ La respuesta asociada permanece disponible en el historial del cliente. La consi
 
 ### Radiografía de un proceso
 
-La Radiografía de un proceso es el nombre vigente de este módulo en todo el Portal: inicio público, vista del cliente, resultado, informe PDF, historial y administración. Sustituye a «Diagnóstico digital» (también llamado de madurez digital) porque el análisis se centra en **un proceso específico** y en su cuello de botella, no en una evaluación general del negocio.
+La Radiografía de un proceso es el módulo de análisis del Portal: inicio público, vista del cliente, resultado, informe PDF, historial y administración. Sustituye al «Diagnóstico digital» (de madurez digital, seis ejes) porque analiza **un proceso específico** y su cuello de botella, no una evaluación general del negocio. Lo conduce la persona responsable del proceso, que no necesita conocer el resto del negocio.
 
-**Transición (diciembre de 2026).** Cambió la comunicación; el modelo todavía no. Hasta que se cargue la nueva guía de análisis y respuesta desde Configuraciones, el motor conserva la lógica anterior descrita a continuación (seis ejes, escala de 0 a 5 y lectura de autoevaluación orientativa). Rutas, tablas y funciones mantienen sus nombres técnicos (`#diagnostico`, `#diagnosticos`, `#admin-diagnosticos`, `digital_diagnostics`, `digital-diagnostic`) para no romper datos ni enlaces. Los diagnósticos existentes se eliminaron con autorización del propietario.
+La conversación reúne siete datos mínimos: proceso y responsable, qué lo activa y qué espera lograr, pasos con personas y herramientas, frecuencia o volumen, tiempo y costo de hoy, esperas o errores, y qué pasa cuando falla. Se cierra sola cuando conoce proceso, pasos y dónde se atora. Lo que no se dijo queda «por medir» y no se inventa.
 
-Lógica vigente hasta el cambio de modelo. Ayuda al cliente a comprender sus prácticas digitales y decidir qué mejorar primero; es una autoevaluación orientativa y no equivale a una auditoría. El recorrido cubre seis ejes:
+El informe, de máximo dos páginas, contiene: lectura principal, mapa del proceso, dónde se atora y su causa, tres mejoras (con tipo de solución, esfuerzo e impacto), línea base, victoria rápida de la semana, lo que falta por medir y un siguiente paso opcional sin precios. No usa puntajes de madurez, radar ni comparaciones con otras empresas. Cada cita debe existir en lo dicho por la persona y las cifras deben ser suyas.
 
-- dirección y prioridades;
-- presencia y captación;
-- clientes y fidelización;
-- operación y herramientas;
-- datos y decisiones;
-- personas y cuidado digital.
-
-La conversación no fuerza una cantidad fija de preguntas. Interpreta cada respuesta con el contexto acumulado y solicita una aclaración únicamente cuando falta una condición que cambia la calidad del resultado. El nombre técnico interno de la práctica no se muestra al cliente.
-
-Antes de generar el informe, el sistema revisa la cobertura completa de los seis ejes. Cuando falta información relevante, explica qué necesita conocer; si todavía existe información insuficiente, permite continuar y conserva esa condición en el resultado.
-
-Cada diagnóstico finalizado cuenta con URL propia y aparece en **Mis radiografías de procesos**. El historial muestra fecha, negocio, cobertura evaluable y versión del modelo, con una única acción para abrir el resultado.
+Nombres técnicos conservados para no romper datos ni enlaces: `#diagnostico`, `#diagnosticos`, `#admin-diagnosticos`, `digital_diagnostics` y la función `digital-diagnostic`. Los diagnósticos anteriores se eliminaron con autorización del propietario.
 
 ### Modelo de decisión
 
-La metodología del diagnóstico se administra desde Configuraciones como contenido versionado. Separa la guía de análisis de la guía de respuesta y permite mejorar criterios sin cambiar la interfaz en cada ajuste.
+La metodología se administra desde Configuraciones como contenido versionado: una guía de análisis (qué preguntar, cómo reconstruir el mapa, causas, mejoras, línea base y reglas de evidencia) y una guía de respuesta (forma y estilo del informe). Permite mejorar el criterio sin desplegar. Cada sesión conserva la versión activa al comenzar; los cambios posteriores solo afectan a sesiones nuevas.
 
-Las reglas vigentes son:
-
-- distinguir evidencia confirmada, información parcial e información insuficiente;
-- no inventar prácticas, cifras, herramientas ni resultados;
-- evaluar cada práctica de 0 a 5 y promediar las dos prácticas del eje;
-- utilizar los niveles No establecido, Inicial, Repetible, Definido, Medido y Optimizado;
-- explicar los valores decimales como una posición entre dos niveles;
-- vincular las prioridades al objetivo declarado y a la evidencia del negocio;
-- sintetizar capacidades demostradas, cuello de botella y siguiente paso útil sin repetir la conversación.
-
-Cada sesión conserva la versión activa al momento de comenzar. Los cambios posteriores se aplican a sesiones nuevas y no reescriben la metodología de resultados anteriores.
+El código solo fija la forma de los datos: los siete datos mínimos, las causas posibles (falta de información, trabajo manual repetitivo, dependencia de una persona, decisión sin criterio, herramientas desconectadas), los tipos de solución (IA, automatización, cambio de proceso, herramienta a la medida) y los límites de la conversación. Cambiar las secciones del informe sí requiere desplegar.
 
 ### Resultado e informe PDF
 
-El resultado presenta:
-
-- nombre del negocio y lectura principal;
-- explicación de la escala de 0 a 5;
-- gráfico radar y perfil de los seis ejes;
-- síntesis de la evidencia compartida por práctica;
-- tres próximos pasos conectados con el objetivo, una señal de avance y una frecuencia de revisión.
-
-Las prioridades forman una secuencia: una acción prepara la siguiente y evita duplicar el mismo problema. El PDF utiliza una composición continua, texto alineado a la izquierda y menos tarjetas para reducir espacios vacíos y cortes innecesarios.
-
-La plantilla del PDF debe revisarse periódicamente con resultados de distinta extensión. Antes de publicar cambios metodológicos se prueban, como mínimo, casos de servicios, comercio y profesional independiente.
+El resultado presenta el informe descrito arriba, en pantalla y en PDF de máximo dos páginas con texto continuo, sin radar ni escalas. Se conserva en el historial del cliente, con URL propia. Antes de publicar cambios en la guía de respuesta se prueban procesos de servicios, comercio y profesional independiente, y se revisa que el PDF no pase de dos páginas.
 
 ### Administración escalable
 
@@ -183,7 +152,7 @@ La plantilla del PDF debe revisarse periódicamente con resultados de distinta e
 - Los filtros iniciales se administran desde Personalizar portal.
 - «Mostrar todo» es el valor inicial seguro cuando no existe una decisión explícita.
 - Panorama y Personalizar portal no se paginan porque no son listados operativos.
-- El diagnóstico utiliza una ventana móvil de 24 horas para controlar consumo y estabilidad; la administración debe conservar visibilidad sobre los límites por usuario y globales.
+- La radiografía utiliza una ventana móvil de 24 horas para controlar consumo y estabilidad; la administración debe conservar visibilidad sobre los límites por usuario y globales.
 
 ## Operación y despliegue
 
@@ -209,7 +178,7 @@ Un cambio está terminado cuando:
 - incluye pruebas en el navegador y dispositivo móvil usados por el cliente, especialmente para fechas y controles nativos;
 - prioriza los flujos que modifican datos: clientes, proyectos, servicios, pagos, comprobantes y encuestas;
 - comprueba la regresión de los módulos existentes antes de publicar;
-- valida el recorrido completo de la radiografía: iniciar, responder los seis ejes, aclarar cuando corresponda, generar, descargar PDF, abrir la URL individual y regresar al historial;
+- valida el recorrido completo de la radiografía: iniciar, describir un proceso, generar, descargar PDF, abrir la URL individual y regresar al historial;
 - verifica que el informe no invente evidencia y que las prioridades respondan al objetivo declarado;
 - fue probado en producción en el flujo afectado;
 - su resultado y alcance se comunicaron con precisión.
@@ -220,7 +189,7 @@ Las siguientes mejoras deben partir de necesidades reales de operación. Cada m�
 
 Para la Radiografía de un proceso se prioriza:
 
-- cargar la guía de análisis y la guía de respuesta del nuevo modelo desde Configuraciones y retirar la etiqueta «6 Ejes» y la lectura de «autoevaluación orientativa»;
+- validar el recorrido real de punta a punta (público con Turnstile y autenticado) y revisar una muestra de informes;
 
 - reforzar la clasificación de objetivos comerciales;
 - hacer más estricta la lectura principal para sintetizar fortaleza, cuello de botella y decisión siguiente;
@@ -253,10 +222,15 @@ Para la Radiografía de un proceso se prioriza:
 
 ## Historial de cambios
 
+### 1.4
+
+- Nuevo motor de la Radiografía de un proceso: conversación sobre un proceso, informe de dos páginas guiado por las guías de Configuraciones, sin ejes ni puntajes.
+- Reescritura de las pruebas del módulo.
+
 ### 1.3
 
 - Cambio de comunicación de «Diagnóstico digital» a «Radiografía de un proceso» en inicio, vista del cliente, resultado, PDF y administración.
-- Eliminación de los diagnósticos existentes y registro de la transición: modelo de seis ejes vigente hasta cargar la nueva guía.
+- Eliminación de los diagnósticos existentes con autorización del propietario.
 - Publicación en `main` del Portal (commit `f995fc3`).
 
 ### 1.2
