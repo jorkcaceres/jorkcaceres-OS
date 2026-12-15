@@ -23,7 +23,7 @@ La V1.1 validó cómo ampliar un activo digital desde la gestión de proyectos h
 
 ### Radiografía de un proceso del Portal Jorkcáceres (antes Diagnóstico digital)
 
-El Diagnóstico digital validó un recorrido adaptable de seis ejes, un modelo de decisión editable y versionado, y un informe que distingue evidencia, información parcial e insuficiencia antes de priorizar acciones.
+El Diagnóstico digital validó un recorrido adaptable de seis ejes, un modelo de decisión editable y versionado, y un informe que distingue evidencia, información parcial e insuficiencia antes de priorizar acciones. La Radiografía de un proceso que lo sustituyó, validada en pruebas internas y con un caso real, mostró que acotar el análisis a un proceso concreto entrega una ruta de acción más útil que una evaluación general del negocio, y que las reglas del modelo pueden permanecer editables mientras el servidor verifica la coherencia de las cifras y la evidencia.
 
 ### Propiedades CM
 

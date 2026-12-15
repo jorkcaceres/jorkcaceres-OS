@@ -1,7 +1,7 @@
 # Portal Jorkcáceres
 
 **ID:** JC-001  
-**Versión:** 1.4  
+**Versión:** 1.5  
 **Estado:** Consolidado
 
 ## Objetivo
@@ -129,9 +129,11 @@ La respuesta asociada permanece disponible en el historial del cliente. La consi
 
 La Radiografía de un proceso es el módulo de análisis del Portal: inicio público, vista del cliente, resultado, informe PDF, historial y administración. Sustituye al «Diagnóstico digital» (de madurez digital, seis ejes) porque analiza **un proceso específico** y su cuello de botella, no una evaluación general del negocio. Lo conduce la persona responsable del proceso, que no necesita conocer el resto del negocio.
 
-La conversación reúne siete datos mínimos: proceso y responsable, qué lo activa y qué espera lograr, pasos con personas y herramientas, frecuencia o volumen, tiempo y costo de hoy, esperas o errores, y qué pasa cuando falla. Se cierra sola cuando conoce proceso, pasos y dónde se atora. Lo que no se dijo queda «por medir» y no se inventa.
+La conversación reúne siete datos mínimos: proceso y responsable, qué lo activa y qué espera lograr, pasos con personas y herramientas, frecuencia o volumen, tiempo y costo de hoy, esperas o errores, y qué pasa cuando falla. Se cierra sola cuando conoce proceso, pasos y dónde se atora. Lo que no se dijo queda «por medir» y no se inventa. Antes de cerrar, una verificación revisa que las cifras sean coherentes entre sí (por ejemplo, cantidad por tiempo frente al tiempo total); si encuentra una contradicción, hace una sola pregunta de confirmación, usa la corrección de la persona y deja lo que no se aclare como «por confirmar». Cada pregunta es una sola, sin opciones.
 
-El informe, de máximo dos páginas, contiene: lectura principal, mapa del proceso, dónde se atora y su causa, tres mejoras (con tipo de solución, esfuerzo e impacto), línea base, victoria rápida de la semana, lo que falta por medir y un siguiente paso opcional sin precios. No usa puntajes de madurez, radar ni comparaciones con otras empresas. Cada cita debe existir en lo dicho por la persona y las cifras deben ser suyas.
+La caja de respuesta se envía con Enter; Shift + Enter o Alt + Enter agregan una línea y la caja crece con el texto. En pantallas táctiles Enter hace salto de línea y se envía con el botón.
+
+El informe, de máximo dos páginas, contiene: lectura principal, mapa del proceso, dónde se atora y su causa, tres mejoras (con tipo de solución, esfuerzo e impacto), línea base, victoria rápida de la semana, lo que falta por medir y un siguiente paso solo cuando lo amerite. Ese cierre aparece únicamente si alguna mejora requiere una herramienta a la medida o conectar sistemas, o si el cuello de botella no se resuelve con lo que la persona ya tiene; es una sola frase que invita a conversarlo por WhatsApp, sin precios ni lenguaje comercial. Con pocos datos (un solo paso, o sin volumen, tiempo ni costo) el informe se declara preliminar y su primera mejora es medir antes de optimizar. No usa puntajes de madurez, radar ni comparaciones con otras empresas. Cada cita debe existir en lo dicho por la persona y las cifras deben ser suyas.
 
 Nombres técnicos conservados para no romper datos ni enlaces: `#diagnostico`, `#diagnosticos`, `#admin-diagnosticos`, `digital_diagnostics` y la función `digital-diagnostic`. Los diagnósticos anteriores se eliminaron con autorización del propietario.
 
@@ -139,11 +141,13 @@ Nombres técnicos conservados para no romper datos ni enlaces: `#diagnostico`, `
 
 La metodología se administra desde Configuraciones como contenido versionado: una guía de análisis (qué preguntar, cómo reconstruir el mapa, causas, mejoras, línea base y reglas de evidencia) y una guía de respuesta (forma y estilo del informe). Permite mejorar el criterio sin desplegar. Cada sesión conserva la versión activa al comenzar; los cambios posteriores solo afectan a sesiones nuevas.
 
-El código solo fija la forma de los datos: los siete datos mínimos, las causas posibles (falta de información, trabajo manual repetitivo, dependencia de una persona, decisión sin criterio, herramientas desconectadas), los tipos de solución (IA, automatización, cambio de proceso, herramienta a la medida) y los límites de la conversación. Cambiar las secciones del informe sí requiere desplegar.
+La guía de análisis puede incluir la sección «Verificación antes de cerrar» con las reglas de coherencia. El servidor la lee y ejecuta la revisión como un paso aparte, porque una guía no calcula de forma fiable; las reglas siguen siendo editables desde Configuraciones y, si la sección no existe, no se verifica. Cada informe conserva la versión de las guías con que se hizo, y el historial la muestra.
+
+El código fija la forma de los datos y la evidencia (cada cita debe existir literalmente en lo dicho por la persona y las cifras deben ser suyas; los pasos sin cita se omiten): los siete datos mínimos, las causas posibles (falta de información, trabajo manual repetitivo, dependencia de una persona, decisión sin criterio, herramientas desconectadas), los tipos de solución (IA, automatización, cambio de proceso, herramienta a la medida) y los límites de la conversación. Cambiar las secciones del informe sí requiere desplegar.
 
 ### Resultado e informe PDF
 
-El resultado presenta el informe descrito arriba, en pantalla y en PDF de máximo dos páginas con texto continuo, sin radar ni escalas. Se conserva en el historial del cliente, con URL propia. Antes de publicar cambios en la guía de respuesta se prueban procesos de servicios, comercio y profesional independiente, y se revisa que el PDF no pase de dos páginas.
+El resultado presenta el informe descrito arriba, en pantalla y en PDF de dos páginas, sin radar ni escalas. El PDF muestra el mapa como un flujo de pasos numerados y conectados, las mejoras con etiquetas de tipo, esfuerzo e impacto, y la línea base, la victoria rápida y el cierre en tarjetas. No muestra información interna (versión del modelo ni identificador). El caso extremo, con todos los campos al máximo, puede ocupar tres páginas. Se conserva en el historial del cliente, con URL propia. Antes de publicar cambios en la guía de respuesta se prueban procesos de servicios, comercio y profesional independiente, y se revisa que el PDF no pase de dos páginas.
 
 ### Administración escalable
 
@@ -158,7 +162,7 @@ El resultado presenta el informe descrito arriba, en pantalla y en PDF de máxim
 
 - Los cambios se prueban primero en un entorno local o de prueba sin duplicar innecesariamente la operación real de Supabase.
 - Un cambio en `main` activa la publicación automática, pero no se considera disponible hasta verificar producción.
-- Los cambios estáticos relevantes incrementan la versión de los recursos para reducir problemas de caché.
+- Los cambios estáticos relevantes incrementan la versión de los recursos para reducir problemas de caché. La página de entrada se revalida siempre (`Cache-Control: no-cache`) para que nadie conserve una versión anterior del portal.
 - Cada commit representa una unidad coherente de cambio.
 - Base de datos, secretos y funciones de servidor tienen un ciclo de despliegue propio que debe coordinarse con el frontend.
 - Después de publicar se prueba el flujo modificado y, ante fallos, se revisa el registro de compilación.
@@ -189,10 +193,9 @@ Las siguientes mejoras deben partir de necesidades reales de operación. Cada m�
 
 Para la Radiografía de un proceso se prioriza:
 
-- validar el recorrido real de punta a punta (público con Turnstile y autenticado) y revisar una muestra de informes;
-
+- revisar una muestra de informes reales y llevar el feedback de las personas a las guías (el recorrido completo ya se validó con un caso real el 14 de diciembre de 2026);
 - reforzar la clasificación de objetivos comerciales;
-- hacer más estricta la lectura principal para sintetizar fortaleza, cuello de botella y decisión siguiente;
+- hacer más estricta la lectura principal para que no prometa más de lo que proponen las mejoras;
 - ampliar el modelo con ejemplos de evidencia suficiente e insuficiente;
 - mantener revisión mensual de una muestra de resultados y revisión trimestral de navegación, PDF y comprensión con usuarios reales.
 
@@ -212,6 +215,10 @@ Para la Radiografía de un proceso se prioriza:
 - Una conversación adaptable produce mejores resultados que un cuestionario rígido cuando las aclaraciones responden a vacíos determinantes.
 - Versionar la metodología permite mejorar el criterio sin perder trazabilidad de resultados anteriores.
 - Un informe útil diferencia evidencia, información parcial e insuficiencia y convierte el análisis en una secuencia accionable.
+- Las reglas de comportamiento de un modelo viven en contenido editable y versionado; lo que exige cálculo o garantías (cifras coherentes, citas literales) se verifica en código, con reglas que el propietario sigue controlando.
+- Un modelo se prueba con sesiones ficticias identificables, comparando versiones de las guías sobre los mismos casos; al terminar se borran con autorización y se comprueba el despliegue contra el código publicado.
+- El cliente solo ve lo que le sirve: las etiquetas internas, las versiones técnicas y los identificadores quedan fuera del informe.
+- Una pregunta a la vez, sin opciones, y un informe preliminar honesto valen más que un informe completo con datos supuestos.
 
 ## Relación con otros documentos
 
@@ -221,6 +228,14 @@ Para la Radiografía de un proceso se prioriza:
 - [Revisión de Conocimiento](../conocimiento/Revision_de_Conocimiento.md)
 
 ## Historial de cambios
+
+### 1.5
+
+- Guías 2.1.2: verificación de coherencia antes de cerrar, una sola pregunta de confirmación, informe preliminar con pocos datos y siguiente paso con WhatsApp solo cuando lo amerite.
+- Validación de evidencia más tolerante a mayúsculas y espacios, con un reintento que recibe el motivo del rechazo; pasos sin cita omitidos.
+- PDF rediseñado en dos páginas: mapa visual, etiquetas de esfuerzo e impacto y sin información interna.
+- Caja de respuesta con Enter para enviar; el historial muestra la versión de las guías; la página de entrada se revalida siempre.
+- Eliminación de las sesiones de prueba con autorización del propietario y validación del recorrido completo con un caso real.
 
 ### 1.4
 

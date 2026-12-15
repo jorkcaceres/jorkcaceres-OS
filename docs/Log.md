@@ -1,6 +1,6 @@
 # Log
 
-**Versión:** 1.3  
+**Versión:** 1.4  
 **Estado:** Aprobado
 
 ## Propósito
@@ -8,6 +8,18 @@
 Registrar hitos relevantes en la evolución de Jorkcáceres OS.
 
 ## Hitos relevantes
+
+### Radiografía de un proceso 2.1 del Portal Jorkcáceres
+
+La Radiografía de un proceso incorporó verificación de coherencia antes de cerrar, informe preliminar cuando faltan datos, un PDF rediseñado en dos páginas y un cierre con contacto solo cuando una mejora lo amerita. La metodología se probó con casos ficticios de pequeñas y medianas empresas y con un caso real de punta a punta.
+
+#### Importancia
+
+El hito convirtió el informe en una puerta de entrada para nuevos clientes: parte de un proceso concreto, usa solo lo que la persona dijo y deja claro qué falta por medir.
+
+#### Impacto en la evolución del OS
+
+El OS incorpora criterios para verificar cifras en el servidor con reglas editables, probar modelos con sesiones ficticias versionadas y ocultar al cliente la información interna.
 
 ### Propiedades CM 0.6.2
 

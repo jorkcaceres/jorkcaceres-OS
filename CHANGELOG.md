@@ -4,6 +4,7 @@
 
 ### Actualizado
 
+- Portal Jorkcáceres a la versión documental 1.5: guías 2.1.2 de la Radiografía (verificación de coherencia, informe preliminar, siguiente paso solo cuando lo amerite), PDF rediseñado, caja de respuesta con Enter y caché de la página de entrada.
 - Portal Jorkcáceres a la versión documental 1.4: el Diagnóstico digital pasa a ser la Radiografía de un proceso (un proceso específico, su cuello de botella y tres mejoras), con motor y guías nuevas administradas desde Configuraciones.
 - Activos Digitales, Mantenimiento de Activos, Revisión de Conocimiento y Log con la nueva denominación.
 

@@ -1,6 +1,6 @@
 # Activos Digitales
 
-**Versión:** 1.3  
+**Versión:** 1.4  
 **Estado:** Aprobado
 
 ## Propósito
@@ -83,7 +83,7 @@ Debe fortalecer las capacidades o propiedad intelectual de Jorkcáceres.
 Plataforma propia para dar continuidad a la relación con clientes después del contacto inicial. Integra encuestas públicas, acceso autenticado para clientes y administración de información operativa.
 
 - **Estado:** Consolidado.
-- **Versión actual:** 1.2, base estable.
+- **Versión actual:** 1.5, base estable.
 - **Capacidad principal:** Soluciones Digitales.
 - **Conocimiento asociado:** experiencia de cliente, servicios recurrentes, pagos, Radiografía de un proceso, modelos de decisión, arquitectura, seguridad, operación, QA y despliegue.
 - **Documento:** [Portal Jorkcáceres](activos/Portal_Jorkcaceres.md).
@@ -99,6 +99,10 @@ Aplicación web privada para administrar viviendas arrendadas, relaciones contra
 - **Documento:** [Propiedades CM](activos/Propiedades_CM.md).
 
 ## Historial de cambios
+
+### 1.4
+
+- Actualización de JC-001 a 1.5: guías 2.1.2 de la Radiografía de un proceso, PDF rediseñado y caja de respuesta con Enter.
 
 ### 1.3
 
